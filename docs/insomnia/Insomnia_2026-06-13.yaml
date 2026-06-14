@@ -1,0 +1,104 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: My first collection
+meta:
+  id: wrk_7b992c7058154389a31a13baac856036
+  created: 1781300896558
+  modified: 1781300896558
+  description: ""
+collection:
+  - url: http://localhost:3333/customer
+    name: Cadastro Cliente
+    meta:
+      id: req_3a786aca7ce74cb390d221bc93b4c6a0
+      created: 1781300896563
+      modified: 1781309257112
+      isPrivate: false
+      description: ""
+      sortKey: -1781300896563
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3333/customers
+    name: Listar Cliente
+    meta:
+      id: req_be397e55970d4c7e9e0f327447ae278c
+      created: 1781304705407
+      modified: 1781378104673
+      isPrivate: false
+      description: ""
+      sortKey: -1781300896488
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3333/customer
+    name: Deletar Cliente
+    meta:
+      id: req_7247392a46d04acf837f466fb8eb853d
+      created: 1781308753766
+      modified: 1781308982788
+      isPrivate: false
+      description: ""
+      sortKey: -1781300896463
+    method: DELETE
+    parameters:
+      - name: id
+        value: 6a2c8aabb9549515dc2e0180
+        description: ""
+        disabled: false
+    headers:
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_f752ba201b8a8c31250d453c035a5845ab1081d3
+    created: 1781300896560
+    modified: 1781300896560
+environments:
+  name: Base Environment
+  meta:
+    id: env_f752ba201b8a8c31250d453c035a5845ab1081d3
+    created: 1781300896559
+    modified: 1781300896559
+    isPrivate: false

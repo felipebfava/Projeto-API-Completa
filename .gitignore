@@ -1,0 +1,28 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.development
+.env.production
+
+# IDEs
+.vscode/
+.idea/
+
+# Dependências
+node_modules/
+
+# Build
+dist/
+build/
+
+# Arquivos temporários
+.tmp/
+.cache/
